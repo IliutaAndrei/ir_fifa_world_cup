@@ -1,0 +1,112 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f8;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    color: #111827;
+}
+
+.subtitle {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #6b7280;
+}
+
+.search-form {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.search-form button {
+    padding: 14px 22px;
+    border: none;
+    border-radius: 10px;
+    background: #2563eb;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    background: #1d4ed8;
+}
+
+.results-header {
+    margin-bottom: 20px;
+}
+
+.results-header h2 {
+    margin-bottom: 6px;
+}
+
+.results-header p {
+    color: #6b7280;
+}
+
+.results {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.result-card {
+    background: white;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.result-card h3 {
+    margin-bottom: 8px;
+    color: #111827;
+}
+
+.result-card a {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #2563eb;
+    text-decoration: none;
+    word-break: break-all;
+}
+
+.result-card a:hover {
+    text-decoration: underline;
+}
+
+.score {
+    color: #374151;
+    font-weight: bold;
+}
+
+.snippet {
+    margin-top: 8px;
+    color: #374151;
+    font-size: 14px;
+    line-height: 1.4;
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFA World Cup Search Engine</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>FIFA World Cup Search Engine</h1>
+        <p class="subtitle">
+            Information Retrieval Project – {{ total_docs }} documents indexed
+        </p>
+
+        <form method="POST" class="search-form">
+            <input type="text" name="query" placeholder="Enter your search query..." value="{{ query }}" required>
+            <button type="submit">Search</button>
+        </form>
+
+        {% if query %}
+        <div class="results-header">
+            <h2>Results for "{{ query }}"</h2>
+            <p>{{ results|length }} result(s) found</p>
+        </div>
+        {% endif %}
+
+        <div class="results">
+            {% for result in results %}
+            <div class="result-card">
+                <h3>{{ result.title }}</h3>
+                <a href="{{ result.url }}" target="_blank">{{ result.url }}</a>
+
+                <p class="snippet">{{ result.snippet }}...</p>
+
+                <p class="score">Score: {{ result.score }}</p>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+
+</html>
